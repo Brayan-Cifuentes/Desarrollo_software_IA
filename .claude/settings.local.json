@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Set-Location \"C:\\\\Users\\\\BMCL\\\\Desktop\\\\Curso-Desarrollo-IA\\\\mini-jira\"; npx tsc --noEmit; Write-Host \"Exit: $LASTEXITCODE\")",
+      "PowerShell(New-Item -ItemType Directory -Path \"c:\\\\Users\\\\BMCL\\\\Desktop\\\\Curso-Desarrollo-IA\\\\mini-jira\\\\src\\\\store\" -Force)"
+    ]
+  }
+}
